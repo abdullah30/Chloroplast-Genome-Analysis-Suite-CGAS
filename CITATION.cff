@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
 type: software
-title: "CGAS (Chloroplast Genome Analysis Suite): An Automated Python Pipeline for Comprehensive Comparative Chloroplast Genomics"
+title: "CGAS (Chloroplast Genome Analysis Suite): An automated python pipeline for comprehensive comparative chloroplast genomics"
 authors:
   - family-names: "Abdullah"
     given-names: ""
@@ -24,7 +24,7 @@ keywords:
 license: MIT
 preferred-citation:
   type: article
-  title: "CGAS (Chloroplast Genome Analysis Suite): An Automated Python Pipeline for Comprehensive Comparative Chloroplast Genomics"
+  title: "CGAS (Chloroplast Genome Analysis Suite): An automated python pipeline for comprehensive comparative chloroplast genomics"
   authors:
     - family-names: "Abdullah"
       given-names: ""
@@ -33,6 +33,8 @@ preferred-citation:
     - family-names: "Tian"
       given-names: "Xiaoxuan"
   journal: "iMetaOmics"
+  volume: 3
+  start: "e70093"
   year: 2026
-  doi:  https://doi.org/10.1002/imo2.70093
+  doi: "10.1002/imo2.70093"
   url: "https://doi.org/10.1002/imo2.70093"

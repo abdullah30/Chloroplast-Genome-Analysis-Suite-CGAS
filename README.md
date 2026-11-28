@@ -605,9 +605,9 @@ If you use CGAS in your research, please cite:
 
 **Preferred Citation (iMetaOmics):**
 ```
-Abdullah, Rushan Yan, Xiaoxuan Tian (2026). CGAS (Chloroplast Genome Analysis Suite): 
-An Automated Python Pipeline for Comprehensive Comparative Chloroplast Genomics. 
-iMetaOmics. doi: https://doi.org/10.1002/imo2.70093
+Abdullah, Yan, R. and Tian, X. (2026), CGAS (Chloroplast Genome Analysis Suite): 
+An automated python pipeline for comprehensive comparative chloroplast genomics. 
+iMetaOmics, 3: e70093. https://doi.org/10.1002/imo2.70093
 ```
 
 **Alternative Citation Formats:**
@@ -615,32 +615,34 @@ iMetaOmics. doi: https://doi.org/10.1002/imo2.70093
 *APA Style:*
 ```
 Abdullah, Yan, R., & Tian, X. (2026). CGAS (Chloroplast Genome Analysis Suite): 
-An Automated Python Pipeline for Comprehensive Comparative Chloroplast Genomics. 
-iMetaOmics. https://doi.org/10.1002/imo2.70093
+An automated python pipeline for comprehensive comparative chloroplast genomics. 
+iMetaOmics, 3, e70093. https://doi.org/10.1002/imo2.70093
 ```
 
 *MLA Style:*
 ```
 Abdullah, Rushan Yan, and Xiaoxuan Tian. "CGAS (Chloroplast Genome Analysis Suite): 
 An Automated Python Pipeline for Comprehensive Comparative Chloroplast Genomics." 
-iMetaOmics (2026). https://doi.org/10.1002/imo2.70093
+iMetaOmics, vol. 3, 2026, e70093. https://doi.org/10.1002/imo2.70093
 ```
 
 *Chicago Style:*
 ```
 Abdullah, Rushan Yan, and Xiaoxuan Tian. 2026. "CGAS (Chloroplast Genome Analysis Suite): 
 An Automated Python Pipeline for Comprehensive Comparative Chloroplast Genomics." 
-iMetaOmics. https://doi.org/10.1002/imo2.70093
+iMetaOmics 3: e70093. https://doi.org/10.1002/imo2.70093
 ```
 
 **BibTeX:**
 ```bibtex
-@article{abdullah2025cgas,
-  title={CGAS (Chloroplast Genome Analysis Suite): An Automated Python Pipeline for Comprehensive Comparative Chloroplast Genomics},
+@article{abdullah2026cgas,
+  title={CGAS (Chloroplast Genome Analysis Suite): An automated python pipeline for comprehensive comparative chloroplast genomics},
   author={Abdullah and Yan, Rushan and Tian, Xiaoxuan},
   journal={iMetaOmics},
+  volume={3},
+  pages={e70093},
   year={2026},
-  doi={https://doi.org/10.1002/imo2.70093},
+  doi={10.1002/imo2.70093},
   url={https://doi.org/10.1002/imo2.70093}
 }
 ```

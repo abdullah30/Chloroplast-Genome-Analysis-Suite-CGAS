@@ -435,14 +435,14 @@ def extract_tRNA_introns_from_genbank(gb_file: str):
 
                 exons = [(int(p.start), int(p.end)) for p in exon_parts]
 
-                # tRNA intron formula from module 11 v2 (end+1 / start-1)
+                # Convert zero-based half-open exon bounds to one-based inclusive intron bounds.
                 # Also build gap_sequence for consistency with CDS extraction
                 valid_introns = []
                 gap_sequence  = []
 
                 for i in range(len(exon_parts) - 1):
                     intron_start  = int(exon_parts[i].end) + 1
-                    intron_end    = int(exon_parts[i + 1].start) - 1
+                    intron_end    = int(exon_parts[i + 1].start)
                     intron_length = int(intron_end - intron_start + 1)
 
                     if 0 < intron_length <= MAX_INTRON_LENGTH:

@@ -190,6 +190,11 @@ def normalize_gene_name(gene_name):
     
     # Handle tRNA naming conventions for ALL tRNA genes
     if gene_name.lower().startswith('trn'):
+        # Initiator tRNA-fMet (trnfM) is a distinct gene from elongator trnM and
+        # from trnF (Phe); keep it as 'trnfM' instead of truncating to 'trnF'.
+        fmet = re.match(r'^trnf(?:M|Met)(?:[_\-\(\s]*([ACGTU]{3})\)?)?$', gene_name, re.IGNORECASE)
+        if fmet:
+            return 'trnfM' + (f"-{fmet.group(1).upper()}" if fmet.group(1) else '')
         # Extract the amino acid and anticodon
         # Patterns: trnN-GUU, trnN_GUU, trnN(GUU), trnN_guu, trnN-guu, etc.
         match = re.match(r'(trn[A-Z])[_\-\(]?([A-Z]{3})\)?', gene_name, re.IGNORECASE)

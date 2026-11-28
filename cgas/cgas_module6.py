@@ -235,7 +235,7 @@ def extract_gene_content(genbank_file):
             "Photosynthesis": [
                 ("Photosystem I", "psa"),
                 ("Photosystem II", "psb"),
-                ("NADPH dehydrogenase", "ndh"),
+                ("NADH dehydrogenase", "ndh"),
                 ("Cytochrome b/f complex", "pet"),
                 ("Subunits of ATP synthase", "atp"),
                 ("Large subunit of Rubisco", "rbc"),
@@ -245,7 +245,7 @@ def extract_gene_content(genbank_file):
             "Other genes": [
                 ("Protease", "clp"),
                 ("Maturase", "mat"),
-                ("Envelop membrane protein", "cem"),
+                ("Envelope membrane protein", "cem"),
                 ("Subunit of Acetyl-CoA-carboxylase", "acc"),
                 ("C-type cytochrome synthesis gene", "ccs"),
                 ("Translation initiation factor", "infA"),

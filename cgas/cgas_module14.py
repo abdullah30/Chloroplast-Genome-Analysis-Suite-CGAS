@@ -242,6 +242,14 @@ def normalize_gene_name(gene_name, log_replacements=None):
     
     # Handle tRNA naming conventions
     if gene_name.lower().startswith('trn'):
+        # Initiator tRNA-fMet (trnfM) is a distinct gene from elongator trnM and
+        # from trnF (Phe); keep it as 'trnfM' instead of truncating to 'trnF'.
+        fmet = re.match(r'^trnf(?:M|Met)(?:[_\-\(\s]*([ACGTU]{3})\)?)?$', gene_name, re.IGNORECASE)
+        if fmet:
+            normalized = 'trnfM' + (f"-{fmet.group(1).upper()}" if fmet.group(1) else '')
+            if log_replacements is not None and normalized != original_name:
+                log_replacements[original_name] = normalized
+            return normalized
         match = re.match(r'(trn[A-Z])[_\-\(]?([A-Z]{3})\)?', gene_name, re.IGNORECASE)
         if match:
             amino_acid = 'trn' + match.group(1)[3].upper()

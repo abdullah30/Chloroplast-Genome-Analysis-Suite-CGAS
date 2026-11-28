@@ -6,7 +6,7 @@ CGAS Module 11: Gene and tRNA Intron Extraction, Analysis, and Visualization
 This script extracts and analyzes intron positions and lengths from both gene
 (CDS/gene features) and tRNA features in GenBank format files. Results are saved
 in Excel format with separate sheets for gene introns and tRNA introns, featuring
-publication-quality formatting.
+publication-quality formatting. Now, on 28/11/2026; we corrected one base pair error of tRNA introns due to a minor bug in the code. 
 
 Additionally, this module generates high-quality matplotlib figures:
   - Individual gene-structure figures (one per species / GenBank file)

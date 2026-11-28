@@ -5,6 +5,7 @@ CGAS Module 6: Publication-Quality Gene Content Tables
 
 This module generates publication-ready gene content tables from GenBank files
 in Microsoft Word format.
+We corrected Envelop to Envelope and NADPH to NADH on 28/11/2026.
 
 Features:
 - Categorizes genes by function (Self-replication, Photosynthesis, Other genes)

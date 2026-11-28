@@ -5,6 +5,7 @@ CGAS Module 14: Phylogenetic Matrix Builder and Tree Inference
 
 Extracts genomic regions from GenBank files, aligns them, creates concatenated
 matrices, and optionally performs phylogenetic inference with IQ-TREE.
+A minor correction was done on 12/11/2026 to avoid conversion of trnfM to trnF. This minor bug was corrected. 
 
 Matrix Types Generated:
 1. Protein-coding genes (CDS) only

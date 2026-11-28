@@ -32,7 +32,7 @@ PREVIOUS IMPROVEMENTS (v1.0):
 - Nucleotide diversity values are ROUNDED to 1 decimal place (0.0, 0.1, 0.2, 0.3, etc.)
 - Region markers (LSC/SSC/IR) are DISABLED as they were not working with clarity
 - All other functionality remains EXACTLY the same
-
+- In version 1.0.1 we also stop conversion of trnfM to trnF to avoid a minor bug. 
 This script performs comprehensive nucleotide diversity (π) analysis for chloroplast
 genomes by extracting genes, introns, and intergenic spacers from GenBank files,
 aligning them with MAFFT, and calculating nucleotide diversity for each region.
